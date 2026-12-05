@@ -1,0 +1,107 @@
+{
+  "counts": {
+    "raw_files": 54,
+    "raw_rows_total": 5658105,
+    "fw1_raw_rows": 1256935,
+    "fw2_raw_rows": 4401170,
+    "clock_reset_rows_dropped": 240,
+    "exact_duplicates_dropped": 7386,
+    "timestamp_overlap_duplicates_dropped": 8,
+    "soc_over_100_blanked": 86,
+    "sentinel_temp_blanked": 113,
+    "undocumented_fw1_fault_codes": {
+      "E33": 118,
+      "E17": 117
+    },
+    "total_duplicates_dropped": 7394,
+    "clean_rows_total": 5650471,
+    "clean_units": 54
+  },
+  "battery_replacements": [
+    {
+      "device_id": "SV-0004",
+      "replacement_date": "2026-01-24",
+      "cycle_before": 599,
+      "cycle_after": 0,
+      "soh_before": 88.9,
+      "soh_after": 100.0
+    },
+    {
+      "device_id": "SV-0035",
+      "replacement_date": "2025-08-29",
+      "cycle_before": 278,
+      "cycle_after": 0,
+      "soh_before": 95.6,
+      "soh_after": 100.0
+    },
+    {
+      "device_id": "SV-0037",
+      "replacement_date": "2025-11-05",
+      "cycle_before": 216,
+      "cycle_after": 0,
+      "soh_before": 96.0,
+      "soh_after": 100.0
+    },
+    {
+      "device_id": "SV-0054",
+      "replacement_date": "2025-10-19",
+      "cycle_before": 243,
+      "cycle_after": 0,
+      "soh_before": 93.2,
+      "soh_after": 100.0
+    }
+  ],
+  "telemetry_gaps_gt30m": [
+    {
+      "device_id": "SV-0002",
+      "gap_start": "2026-02-09 23:55:00",
+      "gap_end": "2026-02-14 07:35:00",
+      "gap_minutes": 6220.0,
+      "grid_v_before": 231.0,
+      "grid_v_after": 230.1,
+      "normal_voltage_before_after": true,
+      "classification": "wifi_drop"
+    },
+    {
+      "device_id": "SV-0012",
+      "gap_start": "2025-09-04 15:25:00",
+      "gap_end": "2025-09-06 18:30:00",
+      "gap_minutes": 3065.0,
+      "grid_v_before": 221.4,
+      "grid_v_after": 214.3,
+      "normal_voltage_before_after": true,
+      "classification": "wifi_drop"
+    },
+    {
+      "device_id": "SV-0015",
+      "gap_start": "2026-01-04 23:55:00",
+      "gap_end": "2026-01-05 00:40:00",
+      "gap_minutes": 45.0,
+      "grid_v_before": 230.8,
+      "grid_v_after": 226.2,
+      "normal_voltage_before_after": true,
+      "classification": "wifi_drop"
+    },
+    {
+      "device_id": "SV-0029",
+      "gap_start": "2025-12-02 23:55:00",
+      "gap_end": "2025-12-06 09:50:00",
+      "gap_minutes": 4915.0,
+      "grid_v_before": 222.4,
+      "grid_v_after": 222.8,
+      "normal_voltage_before_after": true,
+      "classification": "wifi_drop"
+    },
+    {
+      "device_id": "SV-0054",
+      "gap_start": "2025-10-19 09:35:00",
+      "gap_end": "2025-10-20 05:40:00",
+      "gap_minutes": 1205.0,
+      "grid_v_before": 225.7,
+      "grid_v_after": 231.0,
+      "normal_voltage_before_after": true,
+      "classification": "clock_reset_240_dropped_rows"
+    }
+  ],
+  "gt_benchmark_kwh_per_kwp_day": 4.098
+}

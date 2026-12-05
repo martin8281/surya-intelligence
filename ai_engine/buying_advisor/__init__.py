@@ -1,0 +1,1 @@
+"""Smart Buying Advisor package."""

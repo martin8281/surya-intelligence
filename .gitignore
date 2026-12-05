@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Environment & local databases
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Large telemetry artifacts (regenerated via `python -m data_pipeline.run_all`)
+data/processed/clean_telemetry.parquet
+
+# OS
+.DS_Store
+Thumbs.db
